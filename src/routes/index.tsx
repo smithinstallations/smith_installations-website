@@ -360,7 +360,8 @@ function Index() {
             <div className="mb-10 text-center">
               <h2 className="text-3xl font-semibold tracking-tight">Get in touch</h2>
               <p className="mt-3 text-muted-foreground">
-                Tell us what you need and we will respond within one business day.
+                Tell us what you need and we will respond within one business day. Prefer email? Write to{" "}
+                <a href="mailto:projects@smithinstallations.com" className="font-semibold text-foreground hover:text-primary">projects@smithinstallations.com</a>.
               </p>
             </div>
             <div className="rounded-xl border border-border bg-card p-6 text-card-foreground shadow-sm sm:p-8">
@@ -374,7 +375,9 @@ function Index() {
         <div className="mx-auto max-w-5xl space-y-2 text-center text-sm text-muted-foreground">
           <p>
             Howell, Michigan · Serving businesses across Michigan ·{" "}
-            <a href="tel:+15175186555" className="font-semibold text-foreground hover:text-primary">(517) 518-6555</a>
+            <a href="tel:+15175186555" className="font-semibold text-foreground hover:text-primary">(517) 518-6555</a>{" "}
+            ·{" "}
+            <a href="mailto:projects@smithinstallations.com" className="font-semibold text-foreground hover:text-primary">projects@smithinstallations.com</a>
           </p>
           <p>&copy; {new Date().getFullYear()} Smith Installations LLC. All rights reserved.</p>
         </div>
