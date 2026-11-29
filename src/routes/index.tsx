@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Check, Mail, MapPin, Phone } from "lucide-react";
 import { ContactForm } from "@/components/ContactForm";
 import logoUrl from "@/assets/smith-installations-horizontal-color.svg?url";
 import heroImage from "@/assets/hero-image.jpg";
@@ -240,15 +241,20 @@ function Index() {
                     Explore services
                   </a>
                 </div>
-                <p className="mt-6 text-sm text-muted-foreground">
-                  Based in Howell, Michigan · Serving businesses across Michigan
-                </p>
-                <p className="mt-2 text-sm text-muted-foreground">
-                  Free on-site estimates · Certified installers · Call{" "}
-                  <a href="tel:+15175186555" className="font-semibold text-foreground hover:text-primary">(517) 518-6555</a>{" "}
-                  · Email{" "}
-                  <a href="mailto:projects@smithinstallations.com" className="font-semibold text-foreground hover:text-primary">projects@smithinstallations.com</a>
-                </p>
+                <ul className="mt-8 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-muted-foreground lg:justify-start">
+                  <li className="flex items-center gap-1.5"><Check className="h-4 w-4 text-primary" aria-hidden="true" />Free on-site estimates</li>
+                  <li className="flex items-center gap-1.5"><Check className="h-4 w-4 text-primary" aria-hidden="true" />Certified installers</li>
+                  <li className="flex items-center gap-1.5"><MapPin className="h-4 w-4 text-primary" aria-hidden="true" />Howell, MI · Serving all of Michigan</li>
+                </ul>
+                <div className="mt-6 flex flex-col items-center gap-3 border-t border-border pt-6 sm:flex-row sm:justify-center lg:justify-start">
+                  <a href="tel:+15175186555" className="inline-flex items-center gap-2 text-sm font-semibold text-foreground hover:text-primary">
+                    <Phone className="h-4 w-4 text-primary" aria-hidden="true" />(517) 518-6555
+                  </a>
+                  <span aria-hidden="true" className="hidden h-4 w-px bg-border sm:block" />
+                  <a href="mailto:projects@smithinstallations.com" className="inline-flex items-center gap-2 text-sm font-semibold text-foreground hover:text-primary">
+                    <Mail className="h-4 w-4 text-primary" aria-hidden="true" />projects@smithinstallations.com
+                  </a>
+                </div>
               </div>
               <div className="overflow-hidden rounded-2xl border border-border shadow-sm">
                 <img
