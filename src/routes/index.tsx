@@ -24,7 +24,7 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Smith Installations LLC delivers business technology services: network infrastructure, wireless surveys, phone systems, access control, video surveillance, alarm security, internet, and IT support.",
+          "Smith Installations LLC in Howell, Michigan delivers business technology services: network infrastructure, wireless surveys, phone systems, access control, video surveillance, alarm security, internet, and IT support.",
       },
       { property: "og:title", content: "Smith Installations LLC | Network, Surveillance, Access Control & IT Support" },
       {
@@ -198,12 +198,17 @@ function Index() {
             alt="Smith Installations LLC"
             className="h-10 w-auto sm:h-12"
           />
+          <div className="flex items-center gap-4">
+          <a href="tel:+15175186555" className="hidden text-sm font-semibold text-foreground hover:text-primary sm:inline">
+            (517) 518-6555
+          </a>
           <a
             href="#contact"
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
             Get a quote
           </a>
+          </div>
         </div>
       </header>
 
@@ -236,7 +241,11 @@ function Index() {
                   </a>
                 </div>
                 <p className="mt-6 text-sm text-muted-foreground">
-                  Free on-site estimates · Certified installers · Ongoing support after install
+                  Based in Howell, Michigan · Serving Livingston County and Southeast Michigan
+                </p>
+                <p className="mt-2 text-sm text-muted-foreground">
+                  Free on-site estimates · Certified installers · Call{" "}
+                  <a href="tel:+15175186555" className="font-semibold text-foreground hover:text-primary">(517) 518-6555</a>
                 </p>
               </div>
               <div className="overflow-hidden rounded-2xl border border-border shadow-sm">
@@ -362,8 +371,12 @@ function Index() {
       </main>
 
       <footer className="border-t border-border px-6 py-8">
-        <div className="mx-auto max-w-5xl text-center text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} Smith Installations LLC. All rights reserved.
+        <div className="mx-auto max-w-5xl space-y-2 text-center text-sm text-muted-foreground">
+          <p>
+            Howell, Michigan · Serving Livingston County and Southeast Michigan ·{" "}
+            <a href="tel:+15175186555" className="font-semibold text-foreground hover:text-primary">(517) 518-6555</a>
+          </p>
+          <p>&copy; {new Date().getFullYear()} Smith Installations LLC. All rights reserved.</p>
         </div>
       </footer>
     </div>
