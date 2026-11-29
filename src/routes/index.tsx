@@ -245,7 +245,9 @@ function Index() {
                 </p>
                 <p className="mt-2 text-sm text-muted-foreground">
                   Free on-site estimates · Certified installers · Call{" "}
-                  <a href="tel:+15175186555" className="font-semibold text-foreground hover:text-primary">(517) 518-6555</a>
+                  <a href="tel:+15175186555" className="font-semibold text-foreground hover:text-primary">(517) 518-6555</a>{" "}
+                  · Email{" "}
+                  <a href="mailto:projects@smithinstallations.com" className="font-semibold text-foreground hover:text-primary">projects@smithinstallations.com</a>
                 </p>
               </div>
               <div className="overflow-hidden rounded-2xl border border-border shadow-sm">
