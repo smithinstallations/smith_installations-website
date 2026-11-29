@@ -241,7 +241,7 @@ function Index() {
                   </a>
                 </div>
                 <p className="mt-6 text-sm text-muted-foreground">
-                  Based in Howell, Michigan · Serving Livingston County and Southeast Michigan
+                  Based in Howell, Michigan · Serving businesses across Michigan
                 </p>
                 <p className="mt-2 text-sm text-muted-foreground">
                   Free on-site estimates · Certified installers · Call{" "}
@@ -373,7 +373,7 @@ function Index() {
       <footer className="border-t border-border px-6 py-8">
         <div className="mx-auto max-w-5xl space-y-2 text-center text-sm text-muted-foreground">
           <p>
-            Howell, Michigan · Serving Livingston County and Southeast Michigan ·{" "}
+            Howell, Michigan · Serving businesses across Michigan ·{" "}
             <a href="tel:+15175186555" className="font-semibold text-foreground hover:text-primary">(517) 518-6555</a>
           </p>
           <p>&copy; {new Date().getFullYear()} Smith Installations LLC. All rights reserved.</p>
