@@ -1,5 +1,5 @@
-import { createFileRoute } from "@tanstack/react-router";
-import { Check, Mail, MapPin, Phone } from "lucide-react";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { ArrowRight, Check, Mail, MapPin, Phone } from "lucide-react";
 import { ContactForm } from "@/components/ContactForm";
 import logoUrl from "@/assets/smith-installations-horizontal-color.svg?url";
 import heroImage from "@/assets/hero-image.jpg";
@@ -72,6 +72,7 @@ const services = [
       "Paging and intercom systems",
       "Wireless VoIP deployments",
     ],
+    link: { to: "/wholesale-phone" as const, label: "Estimate your phone bill" },
   },
   {
     title: "Access Control",
@@ -325,6 +326,15 @@ function Index() {
                       </li>
                     ))}
                   </ul>
+                  {"link" in service && (
+                    <Link
+                      to={service.link.to}
+                      className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-foreground hover:text-primary"
+                    >
+                      {service.link.label}
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </Link>
+                  )}
                 </div>
               ))}
             </div>

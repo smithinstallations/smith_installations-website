@@ -10,33 +10,43 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as WholesalePhoneRouteImport } from './routes/wholesale-phone'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WholesalePhoneRoute = WholesalePhoneRouteImport.update({
+  id: '/wholesale-phone',
+  path: '/wholesale-phone',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/wholesale-phone': typeof WholesalePhoneRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/wholesale-phone': typeof WholesalePhoneRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/wholesale-phone': typeof WholesalePhoneRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths: '/' | '/wholesale-phone'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to: '/' | '/wholesale-phone'
+  id: '__root__' | '/' | '/wholesale-phone'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  WholesalePhoneRoute: typeof WholesalePhoneRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +58,19 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/wholesale-phone': {
+      id: '/wholesale-phone'
+      path: '/wholesale-phone'
+      fullPath: '/wholesale-phone'
+      preLoaderRoute: typeof WholesalePhoneRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  WholesalePhoneRoute: WholesalePhoneRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

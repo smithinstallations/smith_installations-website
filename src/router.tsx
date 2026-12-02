@@ -9,6 +9,8 @@ export const getRouter = () => {
     routeTree,
     context: { queryClient },
     scrollRestoration: true,
+    // Match the folder/index.html URLs emitted by static prerendering.
+    trailingSlash: "always",
     defaultPreloadStaleTime: 0,
   });
 
